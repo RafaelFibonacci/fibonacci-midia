@@ -1,0 +1,62 @@
+[
+ {
+  "id": "trig_019kZBqKCTE9ygBqgVGUDrky",
+  "name": "Agenda diária de retornos de cobrança (8h50)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 50 8 * * 1-5",
+  "enabled": true,
+  "next_run_at": "2026-11-26T11:50:00Z",
+  "last_fired_at": "2026-11-25T11:50:55.934778Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-25T11:50:55.919460Z",
+   "finished_at": "2026-11-25T11:51:22.601314Z"
+  },
+  "mac": false
+ },
+ {
+  "id": "trig_014rBkBwVMMbz8jbRZWbt2Lc",
+  "name": "Reserva: Relatório 3 de inadimplentes (dia 5/6)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 5 16 5-9 * *",
+  "enabled": true,
+  "next_run_at": "2026-12-05T19:05:00Z",
+  "last_fired_at": "2026-11-09T19:05:09.984174Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-09T19:05:09.970760Z",
+   "finished_at": "2026-11-09T19:05:20.209454Z"
+  },
+  "mac": false
+ },
+ {
+  "id": "trig_015m1N5ukFCxmw6h3BdWeurD",
+  "name": "Reserva: relatório de inadimplentes HS (R1 e R2)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 5 16 11-20 * *",
+  "enabled": true,
+  "next_run_at": "2026-12-11T19:05:00Z",
+  "last_fired_at": "2026-11-20T19:05:42.743552Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-20T19:05:42.721969Z",
+   "finished_at": "2026-11-20T19:06:01.740329Z"
+  },
+  "mac": false
+ },
+ {
+  "id": "trig_018RA4weurk8AdwEzugUZ1hk",
+  "name": "Lembrete mensal: relatório de cancelados HS",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 10 9 13 * *",
+  "enabled": false,
+  "next_run_at": "2026-11-13T12:10:00Z",
+  "last_fired_at": null,
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ }
+]

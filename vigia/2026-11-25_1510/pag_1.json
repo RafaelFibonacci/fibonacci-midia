@@ -1,0 +1,189 @@
+[
+ {
+  "id": "trig_01FjvHucRYRwySXqy2aESJmu",
+  "name": "Vigia das Automações (Fibonacci Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 0 8-19 * * *",
+  "enabled": true,
+  "next_run_at": "2026-11-25T19:09:15.793742Z",
+  "last_fired_at": "2026-11-25T18:09:53.503476Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_PENDING",
+   "fired_at": "2026-11-25T18:09:53.480661Z"
+  },
+  "mac": false
+ },
+ {
+  "id": "trig_01TipbJMGKhBaL538zcXbB4m",
+  "name": "Vendas semanais (GDI → Alocação)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 35 11,15 * * 1",
+  "enabled": true,
+  "next_run_at": "2026-11-30T14:35:00Z",
+  "last_fired_at": "2026-11-24T16:59:27.781703Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-24T16:59:27.765121Z",
+   "finished_at": "2026-11-24T17:00:28.905188Z"
+  },
+  "mac": true
+ },
+ {
+  "id": "trig_01U9HYhJ3e3Y5BiJtAg8VH3H",
+  "name": "Propostas → RD Station pelo Mac (Fibonacci Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 7 8-19 * * *",
+  "enabled": true,
+  "next_run_at": "2026-11-25T19:07:00Z",
+  "last_fired_at": "2026-11-25T18:07:58.510823Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-25T18:07:58.488254Z",
+   "finished_at": "2026-11-25T18:08:36.475336Z"
+  },
+  "mac": true
+ },
+ {
+  "id": "trig_01B4EZzgNp77DFp5yBd8YrYZ",
+  "name": "Leitura do RD Station pelo Mac (Visão do CEO)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 31 9-19 * * 1-5",
+  "enabled": true,
+  "next_run_at": "2026-11-25T18:31:00Z",
+  "last_fired_at": "2026-11-25T17:31:25.580854Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-25T17:31:25.558035Z",
+   "finished_at": "2026-11-25T17:37:38.643288Z"
+  },
+  "mac": true
+ },
+ {
+  "id": "trig_01GXZtc1x4PKQTdoJ1eVG2Cx",
+  "name": "Leitura do RD Station pelo navegador (Visão do CEO)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 31 9-19 * * 1-5",
+  "enabled": false,
+  "next_run_at": "2026-11-13T18:31:00Z",
+  "last_fired_at": "2026-11-13T17:53:26.769821Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-13T17:53:26.745038Z",
+   "finished_at": "2026-11-13T17:53:41.022588Z"
+  },
+  "mac": true
+ },
+ {
+  "id": "trig_01NfEGuTD5KBuprKJFkUCn3y",
+  "name": "Propostas → RD Station (Fibonacci Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 7 8-19 * * *",
+  "enabled": false,
+  "next_run_at": "2026-11-13T18:07:00Z",
+  "last_fired_at": null,
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": true
+ },
+ {
+  "id": "trig_018gfbk7JTKaqYBa1dhKKwci",
+  "name": "Lembrete de login: GDI e Newcon (dias de relatório)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 0 11 5-28 * *",
+  "enabled": true,
+  "next_run_at": "2026-11-26T14:06:22.383319Z",
+  "last_fired_at": "2026-11-25T14:07:03.451958Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-25T14:07:03.427620Z",
+   "finished_at": "2026-11-25T14:07:26.871476Z"
+  },
+  "mac": false
+ },
+ {
+  "id": "trig_01Rh1Jq2A15K7sKNtEzUDcxz",
+  "name": "Cancelados automático (Newcon → Fibonacci Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 15 11,15 11-28 * *",
+  "enabled": true,
+  "next_run_at": "2026-11-25T18:15:00Z",
+  "last_fired_at": "2026-11-25T14:30:21.236533Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-25T14:30:21.215160Z",
+   "finished_at": "2026-11-25T14:30:53.230498Z"
+  },
+  "mac": true
+ },
+ {
+  "id": "trig_01JrNT6MXWbC513wRvxfuLNB",
+  "name": "Inadimplência automática (GDI → Fibonacci Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 15 11,15 1-9,11-31 * *",
+  "enabled": true,
+  "next_run_at": "2026-11-25T18:15:00Z",
+  "last_fired_at": "2026-11-25T14:30:32.498238Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-25T14:30:32.474356Z",
+   "finished_at": "2026-11-25T14:31:35.563750Z"
+  },
+  "mac": true
+ },
+ {
+  "id": "trig_015ZR4w2L5cQcd7GkWQ9BSWL",
+  "name": "Ateliê Pro · Radar de Tendências",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 41 6 * * 1,4",
+  "enabled": true,
+  "next_run_at": "2026-11-26T09:41:00Z",
+  "last_fired_at": "2026-11-23T09:41:40.753211Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ },
+ {
+  "id": "trig_016vrxm5dHNx4Pi5ihxJuPdm",
+  "name": "Ateliê Pro · Distribuição",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 0 8-20 * * *",
+  "enabled": true,
+  "next_run_at": "2026-11-25T19:08:00.721050Z",
+  "last_fired_at": "2026-11-25T18:08:58.515940Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ },
+ {
+  "id": "trig_016dQawagYX87wGQkWYcoq3P",
+  "name": "Ateliê Pro · Pedidos e Ajustes",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 0 8-20 * * *",
+  "enabled": true,
+  "next_run_at": "2026-11-25T19:00:52.508521Z",
+  "last_fired_at": "2026-11-25T18:01:40.262367Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ },
+ {
+  "id": "trig_01EhRXAeYnvQe1wt7R2uwoLM",
+  "name": "Ateliê Pro · Pauta da semana",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 31 6 * * 1",
+  "enabled": true,
+  "next_run_at": "2026-11-30T09:31:00Z",
+  "last_fired_at": "2026-11-23T09:31:32.393194Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ }
+]

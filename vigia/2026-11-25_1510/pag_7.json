@@ -1,0 +1,18 @@
+[
+ {
+  "id": "trig_019YNnRamUXcZc3GEiH6WMWu",
+  "name": "Esteira de Produção (Marketing do Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 7 7-18 * * 1-5",
+  "enabled": true,
+  "next_run_at": "2026-11-25T19:07:00Z",
+  "last_fired_at": "2026-11-25T18:07:47.304255Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-25T18:07:47.282395Z",
+   "finished_at": "2026-11-25T18:10:20.699871Z"
+  },
+  "mac": false
+ }
+]

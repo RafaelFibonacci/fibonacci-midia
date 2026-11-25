@@ -1,0 +1,18 @@
+[
+ {
+  "id": "trig_015jBNUM11edNYmurZFXD25x",
+  "name": "Relatório quinzenal de reativação de cancelados",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 45 8 1,16 * *",
+  "enabled": true,
+  "next_run_at": "2026-12-01T11:45:00Z",
+  "last_fired_at": "2026-11-16T11:45:29.977129Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-16T11:45:29.962201Z",
+   "finished_at": "2026-11-16T11:48:30.552611Z"
+  },
+  "mac": false
+ }
+]
