@@ -1,0 +1,14 @@
+[
+ {
+  "id": "trig_013PWJKddQw8bmBWysYVDi6H",
+  "name": "Diretor de Arte",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 37 7-18 * * 1-5",
+  "enabled": true,
+  "next_run_at": "2026-11-27T12:37:00Z",
+  "last_fired_at": "2026-11-27T11:37:38.718258Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ }
+]

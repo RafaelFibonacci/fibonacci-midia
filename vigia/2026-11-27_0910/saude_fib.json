@@ -1,0 +1,309 @@
+{
+ "saude": {
+  "em": "2026-11-27T09:12:36-03:00",
+  "itens": [
+   {
+    "id": "trig_01TipbJMGKhBaL538zcXbB4m",
+    "nome": "Vendas semanais (GDI → Alocação)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-24T16:59:27.765121Z",
+    "proxima": "2026-11-30T14:35:00Z",
+    "quando": "Segunda, às 11h35 e 15h35",
+    "mac": true
+   },
+   {
+    "id": "trig_01U9HYhJ3e3Y5BiJtAg8VH3H",
+    "nome": "Propostas → RD Station pelo Mac (Fibonacci Pro)",
+    "grupo": "Fibonacci",
+    "estado": "pausada",
+    "motivo": "O Mac está fora do ar. Ligue o Mac e deixe o app Claude aberto; a tarefa volta sozinha.",
+    "ultima": "2026-11-27T01:15:46.981072Z",
+    "proxima": "2026-11-27T13:07:00Z",
+    "quando": "De hora em hora, das 8h07 às 19h07",
+    "mac": true
+   },
+   {
+    "id": "trig_01B4EZzgNp77DFp5yBd8YrYZ",
+    "nome": "Leitura do RD Station pelo Mac (Visão do CEO)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-27T00:13:44.913288Z",
+    "proxima": "2026-11-27T12:31:00Z",
+    "quando": "Dias úteis, de hora em hora, das 9h31 às 19h31",
+    "mac": true
+   },
+   {
+    "id": "trig_01GXZtc1x4PKQTdoJ1eVG2Cx",
+    "nome": "Leitura do RD Station pelo navegador (Visão do CEO)",
+    "grupo": "Fibonacci",
+    "estado": "desligada",
+    "ultima": "2026-11-13T17:53:26.745038Z",
+    "proxima": "2026-11-13T18:31:00Z",
+    "quando": "Dias úteis, de hora em hora, das 9h31 às 19h31",
+    "mac": true
+   },
+   {
+    "id": "trig_01NfEGuTD5KBuprKJFkUCn3y",
+    "nome": "Propostas → RD Station (Fibonacci Pro)",
+    "grupo": "Fibonacci",
+    "estado": "desligada",
+    "ultima": null,
+    "proxima": "2026-11-13T18:07:00Z",
+    "quando": "De hora em hora, das 8h07 às 19h07",
+    "mac": true
+   },
+   {
+    "id": "trig_018gfbk7JTKaqYBa1dhKKwci",
+    "nome": "Lembrete de login: GDI e Newcon (dias de relatório)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-26T14:07:10.625086Z",
+    "proxima": "2026-11-27T14:06:22.383319Z",
+    "quando": "Dias 5 a 28, às 11h",
+    "mac": false
+   },
+   {
+    "id": "trig_01Rh1Jq2A15K7sKNtEzUDcxz",
+    "nome": "Cancelados automático (Newcon → Fibonacci Pro)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-26T23:20:16.924665Z",
+    "proxima": "2026-11-27T14:15:00Z",
+    "quando": "Dias 11 a 28, às 11h15 e 15h15",
+    "mac": true
+   },
+   {
+    "id": "trig_01JrNT6MXWbC513wRvxfuLNB",
+    "nome": "Inadimplência automática (GDI → Fibonacci Pro)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-26T19:11:52.626096Z",
+    "proxima": "2026-11-27T14:15:00Z",
+    "quando": "Dias 1 a 9 e 11 a 31, às 11h15 e 15h15",
+    "mac": true
+   },
+   {
+    "id": "trig_013PWJKddQw8bmBWysYVDi6H",
+    "nome": "Diretor de Arte",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-27T11:37:38.718258Z",
+    "proxima": "2026-11-27T12:37:00Z",
+    "quando": "Dias úteis, de hora em hora, das 7h37 às 18h37",
+    "mac": false
+   },
+   {
+    "id": "trig_014z1YSyQwrYpqpQMixygbjY",
+    "nome": "Agente do Dossiê",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-10T19:17:07.611206Z",
+    "proxima": "2026-12-01T14:17:00Z",
+    "quando": "Dias 1 a 10, às 11h17 e 16h17",
+    "mac": false
+   },
+   {
+    "id": "trig_01GdVjCcdE9kKC6i3qPa46bj",
+    "nome": "Backup diário do Fibonacci Pro",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-27T01:58:18.081325Z",
+    "proxima": "2026-11-28T01:58:00Z",
+    "quando": "Todo dia às 22h58",
+    "mac": false
+   },
+   {
+    "id": "trig_019YNnRamUXcZc3GEiH6WMWu",
+    "nome": "Esteira de Produção (Marketing do Pro)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-27T12:08:17.772265Z",
+    "proxima": "2026-11-27T13:07:00Z",
+    "quando": "Dias úteis, de hora em hora, das 7h07 às 18h07",
+    "mac": false
+   },
+   {
+    "id": "trig_01Aja2WF4sSZ7jEBHaFc4jz7",
+    "nome": "Diretor de Presença no Google",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-26T12:43:49.291712Z",
+    "proxima": "2026-11-27T12:43:00Z",
+    "quando": "Dias úteis, às 9h43",
+    "mac": false
+   },
+   {
+    "id": "trig_01YL6yZMsW9a2vXL1E3YgR9y",
+    "nome": "Diretor de Prova Social",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-26T12:13:58.733671Z",
+    "proxima": "2026-11-27T12:13:00Z",
+    "quando": "Dias úteis, às 9h13",
+    "mac": false
+   },
+   {
+    "id": "trig_01Jx1fEYGuzSnFyPXHqnQsSN",
+    "nome": "Diretor de Conversão",
+    "grupo": "Fibonacci",
+    "estado": "desligada",
+    "ultima": null,
+    "proxima": "2026-11-02T10:37:00Z",
+    "quando": "Dias úteis, de hora em hora, das 7h37 às 17h37",
+    "mac": false
+   },
+   {
+    "id": "trig_01C6yAamaybyyRigvdet9sAw",
+    "nome": "Diretor de Distribuição",
+    "grupo": "Fibonacci",
+    "estado": "desligada",
+    "ultima": null,
+    "proxima": "2026-11-02T10:27:00Z",
+    "quando": "Dias úteis, de hora em hora, das 7h27 às 18h27",
+    "mac": false
+   },
+   {
+    "id": "trig_01XGTDcnrWYouaSsn7YLBaz4",
+    "nome": "Diretor de Vídeo",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-27T11:33:39.737446Z",
+    "proxima": "2026-11-30T11:33:00Z",
+    "quando": "Dias úteis, às 8h33",
+    "mac": false
+   },
+   {
+    "id": "trig_01UNuFoXyEzGVEZLAuA5WyhA",
+    "nome": "Diretor de Performance",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-27T09:13:39.616001Z",
+    "proxima": "2026-11-30T09:13:00Z",
+    "quando": "Dias úteis, às 6h13",
+    "mac": false
+   },
+   {
+    "id": "trig_013GtYuq1yKGpKG4gfB9rUCe",
+    "nome": "Diretor de Copy",
+    "grupo": "Fibonacci",
+    "estado": "desligada",
+    "ultima": null,
+    "proxima": "2026-11-02T10:47:00Z",
+    "quando": "Dias úteis, de hora em hora, das 7h47 às 17h47",
+    "mac": false
+   },
+   {
+    "id": "trig_01EQU2VNXnjrwteCf3gNVHGi",
+    "nome": "Diretor de Arte (antigo, sem Google Drive)",
+    "grupo": "Fibonacci",
+    "estado": "desligada",
+    "ultima": "2026-11-03T23:15:24.514939Z",
+    "proxima": "2026-11-04T10:37:00Z",
+    "quando": "Dias úteis, de hora em hora, das 7h37 às 18h37",
+    "mac": false
+   },
+   {
+    "id": "trig_013qDfgkWgwuFv1RTh11W6a3",
+    "nome": "Radar de Conteúdo: alertas de última hora (Marketing do Pro)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-26T20:40:35.950753Z",
+    "proxima": "2026-11-27T15:40:00Z",
+    "quando": "Dias úteis, às 12h40 e 17h40",
+    "mac": false
+   },
+   {
+    "id": "trig_01R572WnfX9BA92CPRjGAoqv",
+    "nome": "Radar de Conteúdo: varredura da manhã (Marketing do Pro)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-27T09:40:28.918672Z",
+    "proxima": "2026-11-30T09:40:00Z",
+    "quando": "Dias úteis, às 6h40",
+    "mac": false
+   },
+   {
+    "id": "trig_01UqCZuVdFzqJAUtbHA5mEdp",
+    "nome": "Agente semanal de conteúdo (Marketing do Pro)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-23T09:51:34.104626Z",
+    "proxima": "2026-11-30T09:51:00Z",
+    "quando": "Segunda, às 6h51",
+    "mac": false
+   },
+   {
+    "id": "trig_016xEPhd63KcZkpjWHarDZab",
+    "nome": "Painel comercial RD Station (Visão do CEO)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-26T21:20:36.489999Z",
+    "proxima": "2026-11-27T13:20:00Z",
+    "quando": "Todo dia, às 10h20, 12h20, 14h20, 16h20 e 18h20",
+    "mac": false
+   },
+   {
+    "id": "trig_018RkBPSAT1u23qY1RevifpD",
+    "nome": "Verificação dos relatórios HS (alertas do Fibonacci Pro)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-26T19:20:44.226888Z",
+    "proxima": "2026-11-27T13:20:00Z",
+    "quando": "Dias úteis, às 10h20, 12h20 e 16h20",
+    "mac": false
+   },
+   {
+    "id": "trig_019kZBqKCTE9ygBqgVGUDrky",
+    "nome": "Agenda diária de retornos de cobrança (8h50)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-27T11:51:15.907066Z",
+    "proxima": "2026-11-30T11:50:00Z",
+    "quando": "Dias úteis, às 8h50",
+    "mac": false
+   },
+   {
+    "id": "trig_014rBkBwVMMbz8jbRZWbt2Lc",
+    "nome": "Reserva: Relatório 3 de inadimplentes (dia 5/6)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-09T19:05:09.970760Z",
+    "proxima": "2026-12-05T19:05:00Z",
+    "quando": "Dias 5 a 9, às 16h05",
+    "mac": false
+   },
+   {
+    "id": "trig_015m1N5ukFCxmw6h3BdWeurD",
+    "nome": "Reserva: relatório de inadimplentes HS (R1 e R2)",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-20T19:05:42.721969Z",
+    "proxima": "2026-12-11T19:05:00Z",
+    "quando": "Dias 11 a 20, às 16h05",
+    "mac": false
+   },
+   {
+    "id": "trig_018RA4weurk8AdwEzugUZ1hk",
+    "nome": "Lembrete mensal: relatório de cancelados HS",
+    "grupo": "Fibonacci",
+    "estado": "desligada",
+    "ultima": null,
+    "proxima": "2026-11-13T12:10:00Z",
+    "quando": "Dia 13, às 9h10",
+    "mac": false
+   },
+   {
+    "id": "trig_015jBNUM11edNYmurZFXD25x",
+    "nome": "Relatório quinzenal de reativação de cancelados",
+    "grupo": "Fibonacci",
+    "estado": "ok",
+    "ultima": "2026-11-16T11:45:29.962201Z",
+    "proxima": "2026-12-01T11:45:00Z",
+    "quando": "Dias 1 e 16, às 8h45",
+    "mac": false
+   }
+  ]
+ },
+ "atualizado": "2026-11-27T09:12:36-03:00"
+}
