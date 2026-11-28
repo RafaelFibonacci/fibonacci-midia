@@ -1,0 +1,48 @@
+{
+ "saude": {
+  "em": "2026-11-28T12:12:45-03:00",
+  "itens": [
+   {
+    "id": "trig_015ZR4w2L5cQcd7GkWQ9BSWL",
+    "nome": "Ateliê Pro · Radar de Tendências",
+    "grupo": "Ateliê",
+    "estado": "ok",
+    "ultima": "2026-11-26T09:41:21.079019Z",
+    "proxima": "2026-11-30T09:41:00Z",
+    "quando": "Segunda e quinta, às 6h41",
+    "mac": false
+   },
+   {
+    "id": "trig_016vrxm5dHNx4Pi5ihxJuPdm",
+    "nome": "Ateliê Pro · Distribuição",
+    "grupo": "Ateliê",
+    "estado": "ok",
+    "ultima": "2026-11-28T15:08:53.479096Z",
+    "proxima": "2026-11-28T16:08:00.721050Z",
+    "quando": "De hora em hora, das 8h às 20h",
+    "mac": false
+   },
+   {
+    "id": "trig_016dQawagYX87wGQkWYcoq3P",
+    "nome": "Ateliê Pro · Pedidos e Ajustes",
+    "grupo": "Ateliê",
+    "estado": "ok",
+    "ultima": "2026-11-28T15:01:28.004698Z",
+    "proxima": "2026-11-28T16:00:52.508521Z",
+    "quando": "De hora em hora, das 8h às 20h",
+    "mac": false
+   },
+   {
+    "id": "trig_01EhRXAeYnvQe1wt7R2uwoLM",
+    "nome": "Ateliê Pro · Pauta da semana",
+    "grupo": "Ateliê",
+    "estado": "ok",
+    "ultima": "2026-11-23T09:31:32.393194Z",
+    "proxima": "2026-11-30T09:31:00Z",
+    "quando": "Segunda, às 6h31",
+    "mac": false
+   }
+  ]
+ },
+ "atualizado": "2026-11-28T12:12:45-03:00"
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "id": "trig_01JrNT6MXWbC513wRvxfuLNB",
+  "name": "Inadimplência automática (GDI → Fibonacci Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 15 11,15 1-9,11-31 * *",
+  "enabled": false,
+  "next_run_at": "2026-11-28T18:15:00Z",
+  "last_fired_at": "2026-11-27T19:08:27.496865Z",
+  "suspension_reason": "device_absent",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-27T19:08:27.480980Z",
+   "finished_at": "2026-11-27T19:09:09.826955Z"
+  },
+  "mac": true
+ },
+ {
+  "id": "trig_015ZR4w2L5cQcd7GkWQ9BSWL",
+  "name": "Ateliê Pro · Radar de Tendências",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 41 6 * * 1,4",
+  "enabled": true,
+  "next_run_at": "2026-11-30T09:41:00Z",
+  "last_fired_at": "2026-11-26T09:41:21.079019Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ },
+ {
+  "id": "trig_016vrxm5dHNx4Pi5ihxJuPdm",
+  "name": "Ateliê Pro · Distribuição",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 0 8-20 * * *",
+  "enabled": true,
+  "next_run_at": "2026-11-28T16:08:00.721050Z",
+  "last_fired_at": "2026-11-28T15:08:53.479096Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ },
+ {
+  "id": "trig_016dQawagYX87wGQkWYcoq3P",
+  "name": "Ateliê Pro · Pedidos e Ajustes",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 0 8-20 * * *",
+  "enabled": true,
+  "next_run_at": "2026-11-28T16:00:52.508521Z",
+  "last_fired_at": "2026-11-28T15:01:28.004698Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": false
+ }
+]
