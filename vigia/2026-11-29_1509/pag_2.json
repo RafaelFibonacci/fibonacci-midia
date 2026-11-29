@@ -1,0 +1,62 @@
+[
+ {
+  "id": "trig_01GXZtc1x4PKQTdoJ1eVG2Cx",
+  "name": "Leitura do RD Station pelo navegador (Visão do CEO)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 31 9-19 * * 1-5",
+  "enabled": false,
+  "next_run_at": "2026-11-13T18:31:00Z",
+  "last_fired_at": "2026-11-13T17:53:26.769821Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-13T17:53:26.745038Z",
+   "finished_at": "2026-11-13T17:53:41.022588Z"
+  },
+  "mac": true
+ },
+ {
+  "id": "trig_01NfEGuTD5KBuprKJFkUCn3y",
+  "name": "Propostas → RD Station (Fibonacci Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 7 8-19 * * *",
+  "enabled": false,
+  "next_run_at": "2026-11-13T18:07:00Z",
+  "last_fired_at": null,
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": null,
+  "mac": true
+ },
+ {
+  "id": "trig_018gfbk7JTKaqYBa1dhKKwci",
+  "name": "Lembrete de login: GDI e Newcon (dias de relatório)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 0 11 5-28 * *",
+  "enabled": true,
+  "next_run_at": "2026-12-05T14:06:22.383319Z",
+  "last_fired_at": "2026-11-28T14:06:45.039313Z",
+  "suspension_reason": "",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-28T14:06:45.025059Z",
+   "finished_at": "2026-11-28T14:06:58.639470Z"
+  },
+  "mac": false
+ },
+ {
+  "id": "trig_01Rh1Jq2A15K7sKNtEzUDcxz",
+  "name": "Cancelados automático (Newcon → Fibonacci Pro)",
+  "cron_expression": "CRON_TZ=America/Sao_Paulo 15 11,15 11-28 * *",
+  "enabled": false,
+  "next_run_at": "2026-12-11T14:15:00Z",
+  "last_fired_at": "2026-11-27T19:08:39.183024Z",
+  "suspension_reason": "device_absent",
+  "ended_reason": "",
+  "last_run": {
+   "status": "ROUTINE_RUN_STATUS_SUCCEEDED",
+   "fired_at": "2026-11-27T19:08:39.167428Z",
+   "finished_at": "2026-11-27T19:09:24.301668Z"
+  },
+  "mac": true
+ }
+]
