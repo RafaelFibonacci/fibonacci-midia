@@ -1,0 +1,5 @@
+[
+{"id":"trig_01Aja2WF4sSZ7jEBHaFc4jz7","name":"Diretor de Presença no Google","cron_expression":"CRON_TZ=America/Sao_Paulo 43 9 * * 1-5","enabled":true,"next_run_at":"2026-12-03T12:43:00Z","last_fired_at":"2026-12-02T12:43:19.937363Z","suspension_reason":"","ended_reason":"","last_run":{"status":"ROUTINE_RUN_STATUS_SUCCEEDED","fired_at":"2026-12-02T12:43:19.915142Z","finished_at":"2026-12-02T12:44:14.734941Z"},"mac":false},
+{"id":"trig_01YL6yZMsW9a2vXL1E3YgR9y","name":"Diretor de Prova Social","cron_expression":"CRON_TZ=America/Sao_Paulo 13 9 * * 1-5","enabled":true,"next_run_at":"2026-12-03T12:13:00Z","last_fired_at":"2026-12-02T12:13:37.385327Z","suspension_reason":"","ended_reason":"","last_run":{"status":"ROUTINE_RUN_STATUS_SUCCEEDED","fired_at":"2026-12-02T12:13:37.368998Z","finished_at":"2026-12-02T12:14:24.175065Z"},"mac":false},
+{"id":"trig_01Jx1fEYGuzSnFyPXHqnQsSN","name":"Diretor de Conversão","cron_expression":"CRON_TZ=America/Sao_Paulo 37 7-17 * * 1-5","enabled":false,"next_run_at":"2026-11-02T10:37:00Z","last_fired_at":null,"suspension_reason":"","ended_reason":"","last_run":null,"mac":false}
+]

@@ -1,0 +1,4 @@
+[
+{"id":"trig_01C6yAamaybyyRigvdet9sAw","name":"Diretor de Distribuição","cron_expression":"CRON_TZ=America/Sao_Paulo 27 7-18 * * 1-5","enabled":false,"next_run_at":"2026-11-02T10:27:00Z","last_fired_at":null,"suspension_reason":"","ended_reason":"","last_run":null,"mac":false},
+{"id":"trig_01XGTDcnrWYouaSsn7YLBaz4","name":"Diretor de Vídeo","cron_expression":"CRON_TZ=America/Sao_Paulo 33 8 * * 1-5","enabled":true,"next_run_at":"2026-12-03T11:33:00Z","last_fired_at":"2026-12-02T11:33:58.291082Z","suspension_reason":"","ended_reason":"","last_run":{"status":"ROUTINE_RUN_STATUS_SUCCEEDED","fired_at":"2026-12-02T11:33:58.270621Z","finished_at":"2026-12-02T11:35:03.427852Z"},"mac":false}
+]
