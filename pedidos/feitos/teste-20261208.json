@@ -1,0 +1,13 @@
+{
+ "id": "teste-20261208",
+ "pedido": {
+  "id": "teste-20261208",
+  "nome": "teste-github-20261208",
+  "ratio": "4:5",
+  "prompt": "Fotografia editorial realista de alto padrão: casal brasileiro na faixa dos 40 anos, traços e tons de pele variados, rosto visível e expressão tranquila, roupas sóbrias, conversando na varanda de um apartamento contemporâneo ao entardecer, com a cidade ao fundo desfocada. Luz natural quente, tons neutros e grafite, composição com espaço livre na parte de cima. Sem texto escrito, sem letras, sem números e sem logotipos."
+ },
+ "em": "2026-12-08T14:45:03Z",
+ "ok": true,
+ "arquivo": "ia/teste-github-20261208.jpg",
+ "link": "https://raw.githubusercontent.com/RafaelFibonacci/fibonacci-midia/main/ia/teste-github-20261208.jpg"
+}
