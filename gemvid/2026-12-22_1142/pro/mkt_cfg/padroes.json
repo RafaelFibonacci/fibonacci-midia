@@ -1,0 +1,664 @@
+{
+  "aprovadoEm": "2026-11-12T22:32:51-03:00",
+  "aprovadoPor": "Rafael",
+  "em": "2026-12-16T15:38:00-03:00",
+  "escopo": "Marketing",
+  "historico": [
+    {
+      "em": "2026-11-05T19:01:37-03:00",
+      "txt": "Lista inicial de 30 regras do Marketing aprovada pelo Rafael."
+    },
+    {
+      "em": "2026-11-05T20:11:01-03:00",
+      "txt": "Regra r31 (Radar e fontes) aprovada pelo Rafael."
+    },
+    {
+      "em": "2026-11-05T20:18:43-03:00",
+      "txt": "Regra r31 substituída (notícia sem ligação direta entra com gancho para o consórcio) e regra r32 aprovada (gancho explícito em toda peça que parte de notícia). Aprovadas pelo Rafael."
+    },
+    {
+      "em": "2026-11-06T07:59:38-03:00",
+      "txt": "Regras r33 (logo centralizado no rodapé dos stories) e r34 (stories sem o selo \"Consórcio Private\") aprovadas pelo Rafael."
+    },
+    {
+      "em": "2026-11-06T08:30:06-03:00",
+      "txt": "Regra r35 (prazo da HS pela faixa de crédito e parcela com percentual de 4 casas) aprovada pelo Rafael."
+    },
+    {
+      "em": "2026-11-06T08:33:40-03:00",
+      "txt": "Regra r35 corrigida: o exemplo de R$ 150.000,00 em 180 meses passou a R$ 512,50 (valor da HS informado pelo Rafael), e a regra deixa de citar a conta de 4 casas decimais."
+    },
+    {
+      "em": "2026-11-06T11:36:00-03:00",
+      "txt": "Regras r36 (texto legal padrão da HS nas peças com valores) e r37 (sem a frase \"Sem entrada e sem juros\") aprovadas pelo Rafael."
+    },
+    {
+      "em": "2026-11-06T15:30:00-03:00",
+      "txt": "Regra r38 (sem a mensagem para os assessores, porque o Kit da Semana saiu do Pro) aprovada pelo Rafael."
+    },
+    {
+      "em": "2026-11-06T20:45:00-03:00",
+      "txt": "Regra r39 (toda primeira página com gancho para o consórcio) aprovada pelo Rafael."
+    },
+    {
+      "em": "2026-11-09T12:14:26-03:00",
+      "txt": "Regra r40 (foto real dos stories de data comemorativa) definida pelo Rafael."
+    },
+    {
+      "em": "2026-11-09T15:50:00-03:00",
+      "txt": "Regra r41 (foto real na 1ª tela dos stories de assunto concreto) definida pelo Rafael."
+    },
+    {
+      "em": "2026-11-10T16:31:08-03:00",
+      "txt": "Regra r42 (dois perfis de linguagem: investidor e aquisição; \"sem juros\" no máximo 1 post do feed por semana) aprovada pelo Rafael; exemplo da regra r32 ajustado."
+    },
+    {
+      "em": "2026-11-10T16:42:08-03:00",
+      "txt": "Regra r43 (pelo menos 1 Reels animado por semana, com as páginas de um carrossel em movimento, sem data para o Rafael encaixar no calendário) aprovada pelo Rafael."
+    },
+    {
+      "em": "2026-11-10T18:45:00-03:00",
+      "txt": "Regra r44 (Rotina dos Stories: agente semanal produz Enquete, Bastidor e Carta contemplada para as vagas; Radar segue o quadro Notícia do dia; stories com publicar \"app\" não vão ao Metricool) aprovada pelo Rafael junto com a aba Montar os stories."
+    },
+    {
+      "em": "2026-11-11T10:15:33-03:00",
+      "txt": "Regra r45 (contemplação com estratégia: sem \"depende das assembleias\" nem \"sorte\"; lance embutido, curadoria e grupos de fidelidade; aviso legal só nas simulações) aprovada pelo Rafael; 19 peças reescritas."
+    },
+    {
+      "em": "2026-11-11T10:56:53-03:00",
+      "txt": "Regra r46 (a comunicação mostra a Fibonacci: sem HS nem Itaú em artes, legendas, roteiros e stories; a HS só nas letras pequenas) aprovada pelo Rafael; 8 peças ajustadas."
+    },
+    {
+      "em": "2026-11-12T22:32:51-03:00",
+      "txt": "Regra r47 (logo sempre do kit em alta definição, numa cor só: dourado no escuro, preto no claro) aprovada pelo Rafael; regra r02 ajustada para apontar para a r47."
+    },
+    {
+      "em": "2026-11-14T16:45:00-03:00",
+      "txt": "Regras r48 (rodízio das linhas de criativo: Grafite no máximo 1 de cada 3, Marfim Editorial ao menos 1 por semana, nunca duas iguais seguidas) e r49 (pessoas só em foto real do banco aprovado) aprovadas pelo Rafael; r02 ajustada para apontar para a r48."
+    },
+    {
+      "em": "2026-11-18T16:35:00-03:00",
+      "txt": "Regra r50 (aviso no celular antes do horário quando uma peça aprovada não pode ser agendada) aprovada pelo Rafael."
+    },
+    {
+      "em": "2026-11-25T15:30:00-03:00",
+      "txt": "Regras r51 (toda peça com imagem), r52 (fonte das imagens) e r53 (trava de aprovação) aprovadas pelo Rafael; r22 e r41 ajustadas para acompanhar."
+    },
+    {
+      "em": "2026-12-07T16:45:00-03:00",
+      "txt": "Regra r54 (imagens com IA pelo Gemini, com a IA do Canva como reserva) aprovada pelo Rafael; r52 ajustada para acompanhar."
+    },
+    {
+      "em": "2026-12-07T17:50:00-03:00",
+      "txt": "Regra r13 ajustada pelo Rafael: nenhum criativo (feed, carrossel, Reels ou story) leva o @ na arte, nem na chamada final."
+    },
+    {
+      "em": "2026-12-07T19:35:00-03:00",
+      "txt": "Regras r55 (variação: pessoas e ambientes metade e metade, logo variando de lado, matriz de foto em tela inteira) e r56 (1 Reels por semana narrado com cenas de pessoas) aprovadas pelo Rafael; r22, r33, r48, r49, r52 e r54 ajustadas para liberar pessoas pelo Gemini."
+    },
+    {
+      "em": "2026-12-08T11:05:00-03:00",
+      "txt": "Regra r53 ajustada pelo Rafael: com a arte pronta e dentro da trava, o Diretor de Arte já passa a peça para Para aprovação."
+    },
+    {
+      "em": "2026-12-08T15:00:00-03:00",
+      "txt": "Regras r49, r52 e r54 ajustadas pelo Rafael: a IA do Canva sai de vez; criativo com imagem por IA espera o Gemini em Em produção, e foto real de banco continua valendo."
+    },
+    {
+      "em": "2026-12-12T21:40:00-03:00",
+      "txt": "Regra r57 criada e r42 ajustada pelo Rafael: \"sem juros\" e \"apenas taxa de administração\" fora das notícias e dos stories, banco de ângulos para os ganchos e checagem de frases dos últimos 30 dias pelo Diretor de Copy."
+    },
+    {
+      "em": "2026-12-16T10:55:00-03:00",
+      "txt": "Regra r58 criada pelo Rafael: relatório de inadimplentes gravado no Pro na hora em que é tirado, com todos os dados de cobrança atualizados."
+    },
+    {
+      "em": "2026-12-16T15:38:00-03:00",
+      "txt": "Regra r59 criada pelo Rafael: bônus de R$ 100,00 no mês sem estorno (sem acumular) e teto de R$ 600,00 na bonificação do administrativo."
+    }
+  ],
+  "por": "Claude",
+  "regras": [
+    {
+      "ativa": true,
+      "desde": "2026-11-03",
+      "exemplo": "",
+      "id": "r01",
+      "origem": "Direção de arte aprovada",
+      "regra": "Padrão Private Banking: visual sóbrio de alto padrão, títulos finos em caixa alta e Montserrat nas artes.",
+      "tema": "Marca e visual"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-03",
+      "exemplo": "",
+      "id": "r02",
+      "origem": "Direção de arte aprovada",
+      "regra": "Dourado só em fios e detalhes; logo da Fibonacci numa cor só, conforme a regra r47 (dourado no escuro, preto no claro). O feed alterna as linhas de criativo em rodízio, conforme a regra r48: Grafite em no máximo 1 de cada 3 posts e Marfim Editorial pelo menos 1 vez por semana.",
+      "tema": "Marca e visual"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "Capa do WhatsApp e quadro final das propostas.",
+      "id": "r03",
+      "origem": "Capa do WhatsApp",
+      "regra": "Prova institucional sempre completa: 5 estrelas no Google com as 5 estrelas desenhadas, 5 troféus para as 5 premiações nacionais e \"Mais de R$ 280 milhões\".",
+      "tema": "Marca e visual"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "Certo: R$ 1.000.000,00, R$ 900.000,00 ... R$ 500.000,00.",
+      "id": "r04",
+      "origem": "Criativo Black Friday",
+      "regra": "Tabela de créditos em ordem decrescente, do maior para o menor crédito.",
+      "tema": "Marca e visual"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-10-30",
+      "exemplo": "",
+      "id": "r05",
+      "origem": "Orientação do Rafael",
+      "regra": "Usar \"assessor\" ou \"assessora\", nunca \"vendedor\"; \"vendedor\" só para quem vende o imóvel ou o veículo ao cliente.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-10-30",
+      "exemplo": "",
+      "id": "r06",
+      "origem": "Orientação do Rafael",
+      "regra": "Usar \"valorização\" (do crédito), nunca \"correção\"; \"investimento mensal\" até a contemplação; depois, \"parcela após a contemplação\".",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "Certo: \"consórcio não tem juros\", \"os juros do financiamento\". Errado: \"o juro do financiamento\".",
+      "id": "r07",
+      "origem": "Comentário no Reels da Selic",
+      "regra": "Escrever \"juros\", sempre no plural, nunca \"juro\".",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-04",
+      "exemplo": "Certo: R$ 300.000,00. Errado: R$ 300 mil.",
+      "id": "r08",
+      "origem": "Orientação do Rafael",
+      "regra": "Valores em reais sempre completos, com ponto de milhar e centavos; só \"Mais de R$ 280 milhões\" e números de mercado citados de uma fonte ficam como estão.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-10-30",
+      "exemplo": "",
+      "id": "r09",
+      "origem": "Orientação do Rafael",
+      "regra": "Nunca usar travessão nem meia-risca; usar vírgula, dois-pontos, ponto ou \"·\".",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-03",
+      "exemplo": "",
+      "id": "r10",
+      "origem": "Orientação do Rafael",
+      "regra": "A legenda termina com a assinatura de contato da Fibonacci (até \"Atendemos em todo o Brasil\") e, por último, as hashtags.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-10-31",
+      "exemplo": "",
+      "id": "r11",
+      "origem": "Linha editorial",
+      "regra": "No máximo 3 posts por semana (segunda, quarta e sexta), com quadros em rodízio; 1 deles em Reels.",
+      "tema": "Feed"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-10-31",
+      "exemplo": "",
+      "id": "r12",
+      "origem": "Linha editorial",
+      "regra": "Datas comemorativas e feriados cívicos saem só nos stories; em feriado não sai post do feed (o quadro vai para o dia útil mais próximo).",
+      "tema": "Feed"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-04",
+      "exemplo": "",
+      "id": "r13",
+      "origem": "Comentário no carrossel; ajustada pelo Rafael em 07/12/2026: nenhum criativo leva o @, nem na chamada final.",
+      "regra": "Chamada final só com o botão \"Fale com um assessor\"; a arte não leva o @, telefone, site, endereço nem \"Atendemos em todo o Brasil\" (o @ e os contatos ficam só na assinatura da legenda).",
+      "tema": "Feed"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-04",
+      "exemplo": "Errado: \"27/10/2026\" na capa.",
+      "id": "r14",
+      "origem": "Comentário no carrossel",
+      "regra": "Sem data na capa (primeira página) do carrossel.",
+      "tema": "Feed"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-04",
+      "exemplo": "",
+      "id": "r15",
+      "origem": "Orientação do Rafael",
+      "regra": "Margens do Instagram: nenhum texto, logo ou linha nos 250 px do topo e da base.",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-04",
+      "exemplo": "",
+      "id": "r16",
+      "origem": "Orientação do Rafael",
+      "regra": "Story sem o @ e sem contatos, com fio dourado no rodapé e letras maiores que no feed.",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "Story do Aniversário de Cascavel.",
+      "id": "r17",
+      "origem": "Comentários no story de Cascavel",
+      "regra": "Story com foto: a foto conduz; texto e logo ficam na parte de baixo, dentro da margem, deixando a imagem aparecer.",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "Certo: \"Parabéns, Cascavel · 75 anos\" com a vista da cidade.",
+      "id": "r18",
+      "origem": "Comentários no story de Cascavel",
+      "regra": "Data comemorativa: mensagem de parabéns da Fibonacci explícita e foto real e reconhecível do lugar (cartão postal).",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-04",
+      "exemplo": "",
+      "id": "r19",
+      "origem": "Orientação do Rafael",
+      "regra": "Música só no Reels: Reels gravado com música do catálogo do Instagram; Reels animado com trilha original da Fibonacci (Jazz lounge, a padrão, ou Lo-fi elegante). Post, carrossel e story saem sem música.",
+      "tema": "Reels"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "",
+      "id": "r20",
+      "origem": "Comentário no Reels da Selic",
+      "regra": "Carrossel que vira Reels animado mantém exatamente as páginas aprovadas, em movimento.",
+      "tema": "Reels"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-04",
+      "exemplo": "",
+      "id": "r21",
+      "origem": "Orientação do Rafael",
+      "regra": "Quando o formato da peça muda (por exemplo, feed para story), ela é reestruturada para o novo formato mantendo a mensagem e o objetivo.",
+      "tema": "Reels"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-03",
+      "exemplo": "",
+      "id": "r22",
+      "origem": "Direção de arte aprovada",
+      "regra": "Fotos reais conduzem. Enquanto não há ensaio fotográfico, vale também imagem gerada por IA: ambiente de alto padrão (arquitetura, interiores, fachadas, varandas, paisagem urbana, mesa de trabalho) e, pelo Gemini, pessoas (regra r49). Sem moedas, setas ou casas 3D. A IA do Canva nunca cria pessoas nem rostos.",
+      "tema": "Imagens"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-03",
+      "exemplo": "",
+      "id": "r23",
+      "origem": "Direção de arte aprovada",
+      "regra": "Lista proibida: moedas, cédulas, barras de ouro, cofrinho, setas, gráficos subindo, casas em miniatura ou 3D, maquetes e elementos vermelhos.",
+      "tema": "Imagens"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "",
+      "id": "r24",
+      "origem": "Comentário no carrossel e criativo Black Friday",
+      "regra": "Tema de imóvel: a imagem remete a imóvel de alto padrão, e o imóvel aparece bem, sem escurecer demais.",
+      "tema": "Imagens"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "",
+      "id": "r25",
+      "origem": "Comentário no Reels da Selic",
+      "regra": "Não repetir imagem parecida com a de peças aprovadas ou publicadas nas últimas semanas.",
+      "tema": "Imagens"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-10-31",
+      "exemplo": "",
+      "id": "r26",
+      "origem": "Orientação do Rafael",
+      "regra": "Nada vai ao ar sem a aprovação do Rafael no Pro.",
+      "tema": "Processo"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-04",
+      "exemplo": "",
+      "id": "r27",
+      "origem": "Orientação do Rafael",
+      "regra": "Alteração pedida pelo Rafael vale na hora, sem esperar a próxima rodada dos agentes.",
+      "tema": "Processo"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-10-30",
+      "exemplo": "",
+      "id": "r28",
+      "origem": "Orientação do Rafael",
+      "regra": "Mostrar a prévia antes de publicar.",
+      "tema": "Processo"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "",
+      "id": "r29",
+      "origem": "Story de Cascavel",
+      "regra": "Peça aprovada que não puder sair sozinha (por exemplo, publicação manual) gera aviso na hora para o Rafael.",
+      "tema": "Processo"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-02",
+      "exemplo": "",
+      "id": "r30",
+      "origem": "Orientação do Rafael",
+      "regra": "A fonte sempre nomeia o órgão de origem (\"Abecip, via ...\"); concorrentes servem só como termômetro de temas, nunca como fonte nem cópia.",
+      "tema": "Radar e fontes"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "Notícias de dólar, Ibovespa e Focus que o Rafael descartou não tinham o gancho com o consórcio.",
+      "id": "r31",
+      "origem": "Orientação do Rafael (substitui a regra 31 anterior)",
+      "regra": "Notícia que não fala diretamente de consórcio (crescimento da economia ou de uma cidade, juros, dólar, Ibovespa, Focus, poupança, mercado imobiliário, investimentos) vira achado e peça quando tem um gancho claro que leva ao consórcio: o que o fato muda para quem quer comprar, construir ou investir, e por que o consórcio responde a isso. Sem gancho possível, não entra.",
+      "tema": "Radar e fontes"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-05",
+      "exemplo": "Crescimento de Cascavel → valorização dos imóveis da região → consórcio para investir nesse mercado e ganhar com a valorização. Dólar alto → quem ganha em moeda forte investe no Brasil com mais poder de compra.",
+      "id": "r32",
+      "origem": "Orientação do Rafael",
+      "regra": "Toda peça que parte de uma notícia que não é sobre consórcio deixa o gancho para o consórcio explícito: na última tela do story, na página final do carrossel, no Reels e na legenda.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-06",
+      "exemplo": "Story \"Vai construir?\" (crédito de R$ 500.000,00 para construção): logo dourado centralizado abaixo do fio do rodapé.",
+      "id": "r33",
+      "origem": "Ajuste do Rafael no story de construção Ajustada pelo Rafael em 07/12/2026: pessoas pelo Gemini e mais variação nos criativos.",
+      "regra": "Nos stories, o logo da Fibonacci fica no rodapé, dentro da margem de 250 px da base, com a posição variando entre esquerda, centro e direita conforme a regra r55.",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-06",
+      "exemplo": "Story \"Vai construir?\": o selo dourado acima do título foi retirado.",
+      "id": "r34",
+      "origem": "Ajuste do Rafael no story de construção",
+      "regra": "Stories não levam o selo \"Consórcio Private\".",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-06",
+      "exemplo": "Valores da HS informados pelo Rafael: R$ 150.000,00 em 180 meses, meia parcela de R$ 512,50; R$ 500.000,00 em 220 meses, meia parcela de R$ 1.397,50.",
+      "id": "r35",
+      "origem": "Orientação do Rafael sobre os prazos da HS",
+      "regra": "Simulação de consórcio de imóvel da HS usa o prazo da faixa de crédito: abaixo de R$ 200.000,00, 180 meses; de R$ 200.000,00 a R$ 400.000,00, 200 meses; acima de R$ 400.000,00, 220 meses. O valor da parcela é sempre o da HS, conferido pelo Gerador de Propostas do Pro.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-06",
+      "exemplo": "Story \"Vai construir?\": \"Consórcio imobiliário administrado pela HS Administradora de Consórcios S.A. Grupo com 220 meses e taxa de administração de 1,20% ao ano. Imagem ilustrativa.\"",
+      "id": "r36",
+      "origem": "Ajuste do Rafael no story de construção",
+      "regra": "Peça com valores da HS leva nas letras pequenas: \"Consórcio imobiliário administrado pela HS Administradora de Consórcios S.A. Grupo com X meses e taxa de administração de Y% ao ano. Imagem ilustrativa.\" A taxa de administração é a anual do grupo (taxa total dividida pelos anos do prazo); \"Imagem ilustrativa.\" só entra quando a peça tem foto.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-06",
+      "exemplo": "Story \"Vai construir?\": a linha \"Sem entrada e sem juros.\" abaixo da meia parcela foi retirada.",
+      "id": "r37",
+      "origem": "Ajuste do Rafael no story de construção",
+      "regra": "Peças com valores da HS não usam a frase \"Sem entrada e sem juros\".",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-06",
+      "exemplo": "Ao agendar ou atualizar uma peça no Metricool, a Distribuição grava stories e linkedin, mas não grava msgEquipe.",
+      "id": "r38",
+      "origem": "Pedido do Rafael ao tirar o Kit da Semana do Pro",
+      "regra": "Não escrever a mensagem para os assessores (campo msgEquipe) nas peças: o Kit da Semana saiu do Pro. Os outros desdobramentos (Stories e LinkedIn) continuam.",
+      "tema": "Processo"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-06",
+      "exemplo": "No carrossel do Brasil envelhecendo, a capa deixou de ser só o dado do IBGE e virou: \"O INSS sozinho pode não bastar. Veja como o consórcio pode construir a sua renda de aluguel.\"",
+      "id": "r39",
+      "origem": "Orientação do Rafael ao ver o carrossel do Brasil envelhecendo",
+      "regra": "A primeira página de toda peça (carrossel, post e story) traz um gancho para o consórcio, para a pessoa querer deslizar e ver o resto: o título ou o texto da capa liga o assunto ao consórcio. Vale também para notícias e dados de mercado: o dado entra no miolo, e a capa diz o que ele tem a ver com o consórcio.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-09",
+      "exemplo": "Story da Proclamação da República: Congresso Nacional em preto e branco (Unsplash), texto e logo embaixo.",
+      "id": "r40",
+      "origem": "Decisão do Rafael no story da Proclamação",
+      "regra": "Foto real dos stories de data comemorativa: o Diretor de Arte busca em banco de uso comercial livre (Unsplash ou Pexels), nunca IA, e o Rafael aprova no Pro; se não achar foto que sirva, pede a foto no Pro.",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-09",
+      "exemplo": "Story \"consórcio imobiliário cresce 39%\": fachada de prédio residencial com varandas em preto e branco (Ricardo Gomez Angel, Unsplash) na 1ª tela; dado e chamada nas telas de texto.",
+      "id": "r41",
+      "origem": "Decisão do Rafael no story do consórcio imobiliário (alta de 39,9%)",
+      "regra": "Story com assunto concreto (imóvel, prédio, casa, chaves, obra, terreno, mercado imobiliário, veículo, frota, cidade) leva foto real do próprio assunto na 1ª tela, do Unsplash, do Pexels ou da biblioteca do Canva, com texto e logo embaixo; as outras telas seguem na página de texto. Story de conceito (juros, dólar, planejamento, enquete) também leva imagem na 1ª tela, conforme a r51: não existe mais story só com texto.",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-10",
+      "exemplo": "Investidor: \"o crédito passa por valorização ao longo do prazo e, depois da contemplação, o imóvel pode gerar renda de aluguel\". Aquisição: comparar o custo do financiamento com o consórcio, citando juros e entrada uma vez na peça.",
+      "id": "r42",
+      "origem": "Orientação do Rafael sobre a repetição de \"sem juros, com taxa de administração\" Ajustada pelo Rafael em 12/12/2026.",
+      "regra": "Dois perfis de linguagem. Perfil investidor (patrimônio, renda de aluguel, valorização, alavancagem): falar de rentabilidade, aluguel, valorização do crédito, patrimônio e estratégia; não falar de juros, taxa de administração nem entrada. Perfil aquisição (comprar ou construir imóvel, comprar veículo, sair do aluguel): pode comparar com o financiamento (juros, entrada, renda exigida, taxa de administração), uma vez só por peça. O argumento \"sem juros\" só aparece no feed de aquisição, no máximo 1 vez a cada 2 semanas, e nunca em stories nem em peças de notícia (regra r57). As letras pequenas da HS (regra r36) continuam nas peças com valores.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-10",
+      "exemplo": "Semana de 10/11: \"Reels · Três estratégias para a mesma cota\", feito a partir do carrossel de mesmo nome (peça rea20261110-01).",
+      "id": "r43",
+      "origem": "Pedido do Rafael em 10/11: mais Reels animados para variar o feed e os stories",
+      "regra": "Toda semana, pelo menos 1 Reels animado, com as páginas de um carrossel em movimento. O agente semanal escolhe um carrossel da semana com arte pronta que ainda não virou Reels (de preferência com números ou etapas, sem repetir o tema de um Reels das últimas 3 semanas) e cria uma peça nova de Reels no mesmo formato do Reels da Selic: as mesmas páginas, o Reels animado pedido ao Diretor de Arte (modo carrossel, trilha Jazz lounge) e legenda própria. A peça entra em Para aprovação sem data; o Rafael aprova o vídeo e encaixa no calendário pela aba Feed. O carrossel original continua.",
+      "tema": "Reels"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-10",
+      "exemplo": "Semana de 16/11: segunda 09h30 Bastidor da semana (No app), terça 19h30 Enquete \"Você prefere pagar aluguel ou construir patrimônio?\" (No app), quinta 10h00 Carta contemplada (Metricool) e a Notícia do dia às 12h30 de segunda a sexta (Metricool).",
+      "id": "r44",
+      "origem": "Pedido do Rafael em 10/11: organizar os Stories como o feed (aba Montar os stories e Rotina dos Stories)",
+      "regra": "Rotina dos Stories: mkt_cfg/marca.rotinaStories traz os quadros fixos de story (noticia = Notícia do dia, bastidor = Bastidor da semana, enquete = Enquete ou caixinha, carta = Carta contemplada), cada um com on, dias (1 = segunda ... 7 = domingo) e hora. Cada quadro ligado vira uma vaga em Feed, Stories e Calendário › Montar os stories. Em feriado a rotina não vale (o story da data ocupa o dia). 1) Agente semanal, na rodada de segunda: para cada vaga livre da própria semana (segunda a domingo, só as que estão a mais de 2 horas) dos quadros bastidor, enquete e carta, cria uma peça tipo story, status aprovacao, com a data e a hora da vaga, rotina = id do quadro e quadro = nome do quadro; vaga livre é a que não tem story do mesmo quadro (campo rotina ou quadro) no mesmo dia. 2) Radar: a Notícia do dia sai só nos dias e no horário do quadro noticia, com rotina \"noticia\" e quadro \"Notícia do dia\"; com o quadro desligado, não cria. 3) Enquete ou caixinha: 1 a 2 telas com a pergunta na arte, sem a figurinha; as opções da enquete (ou a pergunta da caixinha) vão no campo legenda da peça; publicar = \"app\". 4) Bastidor da semana: texto curto e a cena a fotografar em esperaFoto.txt (foto ou vídeo real da equipe, do escritório ou de um atendimento, nunca IA); publicar = \"app\". 5) Carta contemplada: só com carta real que o Rafael confirmou (crédito, entrada e parcelas em valores completos, sem nome de cliente); sem carta confirmada, cria a peça com a nota pedindo os dados ao Rafael em vez de inventar; vai pelo Metricool. 6) Esteira e Distribuição: nunca agendam no Metricool um story com publicar = \"app\"; ele é publicado pelo app e marcado como Já publiquei no Pro. Não repetir o tema de um story da rotina dos últimos 30 dias.",
+      "tema": "Stories"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-11",
+      "exemplo": "Antes: \"A contemplação depende das assembleias, por lance ou sorteio, e não há prazo garantido.\" Depois: \"Com o investimento em dia, a cota avança nos grupos de fidelidade, com menos concorrência a cada etapa.\" Story: \"Contemplação com estratégia: lance embutido todo mês e grupos de fidelidade.\"",
+      "id": "r45",
+      "origem": "Orientação do Rafael em 11/11: \"a contemplação depende das assembleias\" fazia o consórcio parecer sorte",
+      "regra": "Contemplação com estratégia (Método Fibonacci®). Nunca escrever que a contemplação \"depende das assembleias\", \"depende de sorte\" ou \"depende de sorteio\", nem usar \"por lance ou sorteio, sem prazo garantido\" como frase solta de aviso. Quando a peça falar de contemplação, mostrar como a Fibonacci aumenta a probabilidade de contemplação: (1) lance embutido, com parte do próprio crédito, programado todo mês pela Fibonacci, sem o cliente se descapitalizar; (2) curadoria dos grupos, com mais contemplações e menor lance; (3) grupos de fidelidade: com o investimento em dia, a cota avança nos grupos de fidelidade (6, 12, 18 e 24 meses), com menos concorrência a cada etapa. Variar o ângulo entre as peças (não repetir a mesma frase na mesma semana) e só falar de contemplação quando o tema pedir: peça que não trata de contemplação não leva frase sobre ela. Nunca prometer data nem \"contemplação garantida\". Aviso legal só nas peças com simulação ou valores, nas letras pequenas da arte, junto do texto da regra r36: \"Simulação ilustrativa. A contemplação segue o regulamento do grupo, sem data definida.\" Vale para feed, carrossel, Reels, stories, legendas, roteiros e artes.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-11",
+      "exemplo": "Antes: \"Uma carta de R$ 500.000,00 da HS, em grupo de 220 meses\". Depois: \"Uma carta de R$ 500.000,00, em grupo de 220 meses\". Story: \"Crédito imobiliário HS\" virou \"Crédito imobiliário\" e \"Simulação HS\" virou \"Simulação Fibonacci\".",
+      "id": "r46",
+      "origem": "Orientação do Rafael em 11/11: valorizar a marca Fibonacci; a HS e o Itaú estão por trás, mas a comunicação mostra a Fibonacci",
+      "regra": "A comunicação mostra a Fibonacci. Nenhum texto público (arte, legenda, roteiro, story, Reels, texto do LinkedIn, post do Google, mensagem) cita HS, HS Consórcios, Itaú ou outra administradora ou banco parceiro, nem em expressões como \"consórcio imobiliário HS\", \"carta da HS\", \"simulação HS\", \"condições da HS\" ou \"prazo HS\". Escreva \"consórcio imobiliário\", \"carta de R$ 500.000,00\", \"Simulação Fibonacci\", \"condições do grupo\", \"prazo pela faixa de crédito\" e \"números reais do grupo\" (prefira \"do grupo\" a \"da administradora\"). A HS aparece só nas letras pequenas da regra r36 (\"Consórcio imobiliário administrado pela HS Administradora de Consórcios S.A. ...\"), em fonte pequena. As regras r35, r36 e r37 continuam valendo para os números: nelas, a HS é só a referência interna dos valores. Títulos internos das peças podem citar a HS.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-12",
+      "exemplo": "Arquivos: marca/svg (vetor) e marca/png (4000 px, fundo transparente). Logo dourado: https://raw.githubusercontent.com/RafaelFibonacci/fibonacci-midia/main/marca/png/fibonacci-logo-horizontal-dourado.png. Logo preto: https://raw.githubusercontent.com/RafaelFibonacci/fibonacci-midia/main/marca/png/fibonacci-logo-horizontal-preto.png. Foto de perfil das redes: https://raw.githubusercontent.com/RafaelFibonacci/fibonacci-midia/main/marca/png/fibonacci-perfil-redes-2048.png.",
+      "id": "r47",
+      "origem": "Orientação do Rafael em 12/11/2026: logo de alta qualidade e alta resolução em todos os criativos, sistemas e materiais",
+      "regra": "Logo sempre em alta definição, do kit oficial aprovado em 12/11/2026 (GitHub fibonacci-midia, pasta marca/): nunca print, recorte, foto do logo ou arquivo antigo. Uma cor só: todo dourado #E2B971 em fundo escuro (Grafite, foto escura) e todo preto #1D1D1B em fundo claro (Marfim, papel). Nunca a espiral de uma cor e o nome digitado de outra, nem o nome escrito à mão ao lado da espiral. No Canva, usar os assets do kit: logo dourado MAHawRreZMY, logo preto MAHawXhny7o, espiral marfim MAHawQJdc-o (marca d'água do Grafite, opacidade 0,3) e espiral ouro escuro MAHawVTDr5U (marca d'água do Marfim, opacidade 0,45). Vale para post, carrossel, story, Reels, capas, foto de perfil, assinatura de e-mail, e-book, apresentações e sistemas. Peças antigas ficam como estão; a regra vale daqui para frente.",
+      "tema": "Marca e visual"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-14",
+      "exemplo": "Sequência boa: Pessoas, Grafite, Marfim Editorial, Bloco, Manchete, Pessoas. Sequência errada: Grafite, Grafite (duas seguidas) ou Grafite, Bloco, Grafite (Grafite 2 vezes em 3). Prévia aprovada em 14/11/2026: novas_linhas_previa.png (capas Patrimônio se constrói em silêncio, Antes de contratar, A chave chega antes para quem planeja e Bradesco sobe a taxa mínima para 15%).",
+      "id": "r48",
+      "origem": "Orientação do Rafael em 14/11/2026: o feed estava \"muito black\"; aprovou quatro linhas novas de criativo (Marfim Editorial, Bloco de Notas, Foto com Pessoas e Manchete) e o rodízio com limite Ajustada pelo Rafael em 07/12/2026: pessoas pelo Gemini e mais variação nos criativos.",
+      "regra": "Carrossel, post e anúncio seguem o rodízio de linhas (não vale para story nem Reels). Linhas: grafite e marfim (matriz mestre), telaCheia (matriz de foto em tela inteira, regra r55) e as novas marfimEditorial, bloco, pessoas e manchete, cuja capa sai da matriz mkt_cfg/arte.linhas.matriz (páginas em linhas.paginas, mapa de campos em linhas.mapa, regras completas em linhas.rodizio). Encaixe: marfimEditorial = frase, reflexão, conceito; bloco = lista, perguntas, checklist; pessoas = casa própria, veículo, família, conquista, atendimento; manchete = só peça de notícia, com fonte e data; grafite = número, simulação, comparação, retrato, aula técnica. Regras: nunca duas peças seguidas da mesma linha; Grafite em no máximo 1 de cada 3 peças seguidas; Marfim Editorial pelo menos 1 vez por semana. Se a linha ideal fere uma regra, use a próxima que se encaixa; se nenhuma, Grafite com o motivo na nota. Nas linhas novas, o miolo do carrossel usa a matriz mestre na paleta de linhas.miolo (Marfim para Marfim Editorial, Bloco e Manchete; Grafite para Pessoas; se faltar página Marfim, o miolo vai todo em Grafite). Grave arte.linha e, nas linhas novas, arte.estilo e o estilo da peça com o nome da linha. Imagem: pessoas troca a foto do topo por uma imagem do Gemini com pessoas (regra r49) ou, como reserva, por uma foto real de linhas.fotosPessoas ainda não usada (nem em linhas.fotosPessoasUsadas nem em fotosUsadas), registrando o id em fotosUsadas; marfimEditorial pode gerar imagem de IA de interior claro, sem pessoas; bloco e manchete mantêm a foto da matriz. telaCheia = qualquer tema com uma imagem forte (pessoas ou ambiente), em especial capa de carrossel e post de frase curta; conta para o rodízio como as outras linhas.",
+      "tema": "Feed"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-14",
+      "exemplo": "Banco inicial de 14/11/2026: 15 fotos do Pexels (casais com a chave da casa, entrega de chave, família, chave do carro, assessor com clientes, aperto de mão, casal lendo o contrato).",
+      "id": "r49",
+      "origem": "Orientação do Rafael em 14/11/2026: criativos com foto de pessoas, sempre de banco de fotos real Ajustada pelo Rafael em 07/12/2026: pessoas pelo Gemini e mais variação nos criativos. Ajustada pelo Rafael em 08/12/2026: sem IA do Canva; a peça espera a imagem do Gemini.",
+      "regra": "Pessoas nas artes (liberadas pelo Rafael em 07/12/2026): (1) imagem do Gemini (Nano Banana), pedida pelo Diretor de Arte e gerada pelo Diretor de Imagem (regra r54): fotografia editorial realista de alto padrão, brasileiros com traços e tons de pele variados, rosto visível e expressão natural, roupas sóbrias, em casas, apartamentos, escritórios e cidades com cara de Brasil. Cenas do público da Fibonacci: investidor no imóvel de aluguel, entrega de chaves ao inquilino, família na casa nova, casal decidindo, atendimento com o assessor, brasileiro no exterior. A cena escrita no imgPedido diz quem aparece, onde e fazendo o quê. Nunca pessoa famosa ou reconhecível, nunca criança sozinha em destaque. (2) Foto real, quando a peça pede foto real ou quando a imagem do Gemini não serve: foto real de banco com licença livre da pasta do Canva Fotos Fibonacci · Pessoas (FAHa66fNpDc), listada em mkt_cfg/arte.linhas.fotosPessoas, sem repetir; quando as fotos acabarem, use outra linha e avise no alerta. A IA do Canva nunca cria pessoas nem rostos.",
+      "tema": "Imagens"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-18",
+      "exemplo": "\"Reels · Esperar também custa (19/11 às 11h50) ainda não pode ser agendada: falta o vídeo do Reels no depósito de mídia do GitHub. Peça ao Claude para resolver antes do horário.\"",
+      "id": "r50",
+      "origem": "Orientação do Rafael em 18/11/2026: o Reels Esperar também custa, aprovado para 18/11 às 11h50, não foi ao ar porque o vídeo animado não tinha o link do GitHub e ninguém foi avisado antes do horário.",
+      "regra": "Aviso antes do horário: na Distribuição, toda peça aprovada (carrossel, post ou Reels) que estiver entre 8 minutos e 3 horas do horário e ainda não puder ser agendada no Metricool gera um aviso no celular do Rafael dizendo o que falta, em palavras simples (vídeo do Reels sem o link do depósito de mídia no GitHub, arte não pronta ou desatualizada, texto ainda não revisado pela Copy, marcador para preencher). Um aviso por horário: grave em dist.alerta o horário avisado e dist.faltando o que falta, sem mudar o status da peça. No Reels animado (anim pronto) sem video.link, o que falta é o vídeo guardado no GitHub fibonacci-midia, feito pelo Claude.",
+      "tema": "Processo"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-25",
+      "exemplo": "Notícia de dólar: 1ª tela com foto de cidade no exterior ou de fachada de alto padrão no Brasil, título por cima; 2ª tela na página de texto.",
+      "id": "r51",
+      "origem": "Orientação do Rafael em 25/11/2026: descartou vários criativos por estarem convencionais, só com texto.",
+      "regra": "Toda peça leva imagem: post, anúncio, capa de carrossel e 1ª tela de story sempre com foto ou ambiente que conduz a arte. Arte só com texto sobre fundo liso (Grafite ou outro) não vai para aprovação. Única exceção: o quadro de frase e reflexão na linha Marfim Editorial do feed. Número em destaque, manchete e dado da semana também levam imagem (ao fundo ou em faixa), ligada ao assunto da peça.",
+      "tema": "Imagens"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-25",
+      "exemplo": "Post Viver de renda: varanda de casa contemporânea ao entardecer, gerada no Canva, sem pessoas.",
+      "id": "r52",
+      "origem": "Escolha do Rafael em 25/11/2026: foto real e ambiente por IA. Ajustada pelo Rafael em 08/12/2026: sem IA do Canva; a peça espera a imagem do Gemini.",
+      "regra": "Fonte das imagens até o ensaio fotográfico: (1) foto real de banco com licença livre (Unsplash, Pexels ou biblioteca do Canva); (2) imagem gerada por IA: só pelo Gemini (Nano Banana), pelo Diretor de Imagem (regra r54), com ambientes e pessoas (regra r49). A IA de imagem do Canva não é mais usada, nem como reserva. Gravar em arte.imagens cada imagem usada (media e descrição). Não repetir imagem parecida com a de peças recentes (r25).",
+      "tema": "Imagens"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-11-25",
+      "exemplo": "Story de enquete montado só com texto: o Diretor de Arte refaz com imagem antes de liberar; até lá a peça aparece em Em produção com o aviso Arte só com texto: falta a imagem.",
+      "id": "r53",
+      "origem": "Orientação do Rafael em 25/11/2026: todo criativo que chega para aprovação já passou pelo Diretor de Arte e pelo Canva, com a arte pronta. Ajustada pelo Rafael em 08/12/2026: as peças do Radar ficavam paradas em Em produção com a arte pronta.",
+      "regra": "Trava de aprovação: a peça só entra em Para aprovação com a arte montada pelo Diretor de Arte no Canva (arte.status pronta e canvaId) e com pelo menos uma imagem em arte.imagens. Peça sem arte, só com texto ou esperando dado do Rafael fica em Em produção no Pro, com o motivo no cartão. Antes de marcar a arte como pronta, o Diretor de Arte confere: tem imagem? a linguagem é diferente da peça anterior do mesmo formato? segue o padrão Private Banking? Em cada rodada, ele refaz as peças com arte.status refazer e as que estão em aprovação sem passar na trava. Assim que a peça passa na trava (arte.status pronta, canvaId e pelo menos uma imagem), o Diretor de Arte muda o status de \"producao\" para \"aprovacao\" na mesma gravação e acrescenta a nota \"Arte pronta: peça em Para aprovação.\" Peça com Copy ainda por revisar (Radar) espera a revisão antes de subir. Peça marcada como refazer, com imagem pedida ao Gemini (arte.status imagem) ou esperando dado do Rafael continua em Em produção.",
+      "tema": "Processo"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-12-07",
+      "exemplo": "Post sobre viver de renda: o Diretor de Arte escreve a cena (varanda de cobertura ao entardecer, sem pessoas), grava o pedido e a peça mostra Imagem no Gemini; na rodada seguinte monta a arte com a imagem do Nano Banana.",
+      "id": "r54",
+      "origem": "Pedido do Rafael em 07/12/2026: imagens dos criativos geradas no Gemini (Nano Banana), que roda no Mac dele, com a IA do Canva só como reserva. Ajustada pelo Rafael em 08/12/2026: sem IA do Canva; a peça espera a imagem do Gemini.",
+      "regra": "Imagens com IA só pelo Gemini (vale para o Diretor de Arte; nunca use o generate-image do Canva). (a) Peça com arte.imgGemini.media e arte.imgGemini.pedidoEm igual a arte.imgPedido.em: use esse media id como a imagem (ela já está no Canva), com a linguagem e a paleta de arte.imgPedido (estilo e paleta). (b) Peça que pede imagem com IA e ainda sem pedido: escreva a cena no padrão de sempre e grave na peça (update, if_version) arte com status \"imagem\" e imgPedido {cena, ratio (\"16:9\", \"3:2\", \"4:5\" ou \"9:16\", o mais próximo do espaço da imagem na matriz; na matriz de tela inteira, \"4:5\" no post e \"9:16\" no story), estilo, paleta, em: agora ISO}, e siga para a próxima peça (não conta como erro). O Diretor de Imagem gera no Gemini, importa no Canva e devolve a peça com status \"fila\" e arte.imgGemini. (c) Peça com arte.status \"imagem\": aguarde, sem prazo e sem reserva da IA do Canva; ela fica em Em produção com o aviso \"Aguardando a imagem do Gemini\" e não vai para aprovação (trava r53). Se a peça tiver data de publicação nas próximas 24 horas e o Gemini estiver fora do ar, o Diretor de Arte pode trocar por foto real de banco (r49 e r52) e avisar no alerta. (d) Num refazer, trate imgPedido e imgGemini antigos como vazios, a não ser que o pedido diga para manter a imagem. Ao gravar a arte pronta, mantenha imgGemini e tire imgReserva, se houver. Fotos reais (pessoas, banco de imagens, foto real do story) seguem como antes.",
+      "tema": "Imagens"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-12-07",
+      "exemplo": "Segunda: post em tela inteira com o investidor no apartamento, logo à esquerda. Terça: carrossel na linha Marfim Editorial com ambiente, logo ao centro. Quarta: story em tela inteira com a assessora atendendo um casal, logo à direita.",
+      "id": "r55",
+      "origem": "Pedido do Rafael em 07/12/2026: intercalar criativos com pessoas e com ambientes, variar a posição do logo e criar muitas variações no feed e nos stories, para não ficar um único jeito de desenvolver.",
+      "regra": "Variação dos criativos (feed e stories). (a) Pessoas e ambientes, metade e metade: em cada semana, metade das peças com imagem leva pessoas (regra r49) e metade leva ambiente; nunca 3 peças seguidas do mesmo tipo no mesmo formato. (b) Logo: a posição varia entre esquerda, centro e direita no rodapé, no feed e no story, sempre dentro das margens (r15 no story); nunca a mesma posição em 3 peças seguidas do mesmo formato. Grave arte.logoPos (\"esq\", \"centro\" ou \"dir\"). (c) Matriz de foto em tela inteira (mkt_cfg/arte.telaCheia): a imagem ocupa a arte inteira, com o gradiente Grafite por cima; no post o texto fica no topo, no story o texto fica embaixo (gradiente virado) e a foto conduz (r17). Selo, título fino com a última palavra em dourado, texto curto e logo dourado, sem @ (r13). Para trocar o logo de lado, mova o elemento do logo: esquerda left 96, centro left 440, direita left 784. (d) Alterne a tela inteira com as matrizes de foto e texto em bloco (matriz mestre e linhas da r48): nunca duas peças seguidas com a mesma combinação de matriz, tipo de imagem (pessoas ou ambiente) e posição do logo. Antes de marcar a arte como pronta, confira a peça anterior do mesmo formato.",
+      "tema": "Marca e visual"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-12-07",
+      "id": "r56",
+      "origem": "Pedido do Rafael em 07/12/2026, depois de aprovar o exemplo do Reels Ativo vs Passivo narrado com cenas de pessoas.",
+      "regra": "Um Reels por semana narrado e com cenas de pessoas: o Agente semanal planeja 1 Reels animado por semana com anim.narrar true. Nesse Reels, as telas levam imagens de pessoas ocupando a tela inteira, com zoom lento e o texto por cima no padrão da matriz de tela inteira (selo, título fino com a última palavra em dourado, texto curto, fio dourado); a última tela leva o botão \"Fale com um assessor\" e o logo, sem @. A abertura usa imagem do Gemini com pessoas (imgPedido com ratio \"9:16\", regra r54); as outras telas usam fotos de pessoas do banco (linhas.fotosPessoas) ou imagens do Gemini já entregues para a peça, uma cena diferente por tela, contando a história do tema. A narração sai pelo Narrador na voz Orus, firme, grave e assertiva. Os outros Reels seguem como hoje.",
+      "tema": "Reels"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-12-12",
+      "exemplo": "Antes (story de notícia): \"Quem quer comprar pode formar o crédito agora: no consórcio não há juros, há taxa de administração, e a carta tem valorização até o uso.\" Depois: \"Com o imóvel subindo, quem planeja agora garante um crédito que acompanha essa valorização até a hora de comprar.\" ou \"Juros altos travam o financiamento; o planejamento não precisa parar: o crédito se forma no seu ritmo, com investimento mensal que cabe no orçamento.\"",
+      "id": "r57",
+      "origem": "Orientação do Rafael em 12/12/2026: muitos criativos quase iguais, com \"não há juros, há taxa de administração\" no gancho das notícias",
+      "regra": "Variedade de argumentos (Diretor de Copy). 1) \"Sem juros\", \"não há juros\", \"não tem juros\" e \"apenas/só taxa de administração\" saem de todas as peças de notícia (Radar e Notícia do dia) e de todos os stories; no feed, só no perfil aquisição e no máximo 1 vez a cada 2 semanas (regra r42). 2) O gancho de uma notícia nasce do próprio fato: o que ele muda para quem quer comprar, construir ou investir, usando um ângulo do banco de ângulos, sem repetir o ângulo usado nas últimas 5 peças de notícia. Banco de ângulos: poder de compra (o crédito acompanha a valorização dos imóveis); valorização do crédito ao longo do prazo; planejamento (comprar no tempo certo, sem pressa e sem improviso); lance embutido para antecipar a contemplação; aluguel x patrimônio (o que se paga de aluguel pode construir patrimônio); fluxo de caixa (investimento mensal que cabe no orçamento); renda de aluguel depois da contemplação; diversificação de patrimônio; venda da carta contemplada; câmbio para quem ganha em moeda forte; construção (crédito liberado em etapas da obra); custo total da compra comparado ao financiamento, só no perfil aquisição. 3) Antes de passar a peça adiante, o Diretor de Copy compara o texto com as peças dos últimos 30 dias (em produção, em aprovação, aprovadas e publicadas) e reescreve qualquer frase, título ou argumento igual ou muito parecido, avisando o que trocou. 4) Os stories também passam pelo Diretor de Copy (vale acima do roteiro da Esteira, que antes revisava só carrossel, post, anúncio e Reels): revise as telas dos stories com estes mesmos critérios. O antigo \"aviso obrigatório de que consórcio não tem juros mas tem taxa de administração\" deixa de existir: juros e taxa de administração só entram numa peça de aquisição que compara com o financiamento.",
+      "tema": "Texto e vocabulário"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-12-16",
+      "exemplo": "Relatório tirado às 10h35 de 16/12/2026: gravado na hora como R1 de dezembro (66 cotas, R$ 82.043,75 em atraso) e regravado com o completo depois das 11h15.",
+      "id": "r58",
+      "origem": "Orientação do Rafael em 16/12/2026: relatório tirado tem que aparecer no Pro na mesma hora.",
+      "regra": "Relatório de inadimplentes da HS (GDI, Classificação de Cobrança: N04, N21, N22 e NCS) é gravado no Pro assim que é tirado, sem esperar nova autorização. Na mesma entrega atualiza todos os dados de cobrança: cotas com parcela em aberto, risco de cancelamento (2 ou mais parcelas e NCS), janela de estorno (menos de 8 parcelas pagas), fila de clientes do ADM, comparação com o relatório anterior do mês e a foto da Evolução. Relatório tirado antes das 11h é gravado como parcial e regravado com o completo depois das 11h15. Nada é apagado: quem pagou fica como regularizado.",
+      "tema": "Processo"
+    },
+    {
+      "ativa": true,
+      "desde": "2026-12-16",
+      "exemplo": "Dezembro com 8 cotas na janela de estorno e nenhuma cancelada: + R$ 100,00. Janeiro também limpo: + R$ 100,00 de novo (não vira R$ 200,00).",
+      "id": "r59",
+      "origem": "Orientação do Rafael em 16/12/2026: remuneração do administrativo com bônus pelo mês sem estorno e teto da bonificação.",
+      "regra": "Programa de Metas do pós-venda (prêmio do administrativo): 1) Mês sem estorno: R$ 100,00 fixos quando nenhuma cota da janela de estorno (até a 8ª parcela) for cancelada no mês, contando pela data do cancelamento; o valor não acumula nem cresce de um mês para o outro. 2) Teto da bonificação: R$ 600,00 no mês, somando inadimplência (até R$ 200,00), mês sem estorno (R$ 100,00), reativação (até R$ 200,00) e avaliações (até R$ 100,00). 3) Valem os valores do Pro, com pagamento a partir de janeiro de 2027.",
+      "tema": "Processo"
+    }
+  ],
+  "temas": [
+    "Marca e visual",
+    "Texto e vocabulário",
+    "Feed",
+    "Stories",
+    "Reels",
+    "Imagens",
+    "Processo",
+    "Radar e fontes"
+  ],
+  "versao": 26
+}
