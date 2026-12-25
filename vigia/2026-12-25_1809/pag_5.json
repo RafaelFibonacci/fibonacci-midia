@@ -1,0 +1,4 @@
+[
+{"id":"trig_016dQawagYX87wGQkWYcoq3P","name":"Ateliê Pro · Pedidos e Ajustes","cron_expression":"CRON_TZ=America/Sao_Paulo 0 8-20 * * *","enabled":true,"next_run_at":"2026-12-25T22:00:52.508521Z","last_fired_at":"2026-12-25T21:01:19.401587Z","suspension_reason":"","ended_reason":"","last_run":{"status":"ROUTINE_RUN_STATUS_SUCCEEDED","fired_at":"2026-12-25T21:01:19.359425Z","finished_at":"2026-12-25T21:01:38.504880Z"},"mac":false},
+{"id":"trig_01EhRXAeYnvQe1wt7R2uwoLM","name":"Ateliê Pro · Pauta da semana","cron_expression":"CRON_TZ=America/Sao_Paulo 31 6 * * 1","enabled":true,"next_run_at":"2026-12-28T09:31:00Z","last_fired_at":"2026-12-21T09:31:20.307325Z","suspension_reason":"","ended_reason":"","last_run":{"status":"ROUTINE_RUN_STATUS_SUCCEEDED","fired_at":"2026-12-21T09:31:20.269699Z","finished_at":"2026-12-21T09:39:52.444137Z"},"mac":false}
+]
